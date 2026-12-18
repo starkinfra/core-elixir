@@ -5,11 +5,11 @@ defmodule StarkCore.MixProject do
     [
       app: :starkcore,
       name: :starkcore,
-      version: "0.1.6",
+      version: "0.2.0",
       homepage_url: "https://starkinfra.com",
       source_url: "https://github.com/starkinfra/core-elixir",
       description: description(),
-      elixir: "~> 1.17.2",
+      elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       package: package()
