@@ -43,7 +43,7 @@ defmodule StarkCore.MixProject do
 
   defp deps do
     [
-      {:starkbank_ecdsa, "~> 1.1.0"},
+      {:starkbank_ecdsa, "~> 2.0.0"},
       {:jason, "~> 1.1"},
       {:ex_doc, ">= 0.0.0", only: :dev, runtime: false}
     ]
